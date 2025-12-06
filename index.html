@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazing Cocktails Team</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Amazing Cocktails</h1>
+    
+    <nav>
+        <a href="index.html">Sākums</a>
+        <a href="about.html">Par mums</a>
+    </nav>
+    
+    <div class="container">
+        <!-- EXAMPLE 1: Margarita -->
+        <section class="cocktail-section">
+            <h2>Piemērs 1: Margarita</h2>
+            <p>Viens no lieliskajiem vasaras koktēļiem, kas ir ar atspirdzinošu saldi-skābu garšu un īpašu tekilas aromātu. Parasti to pasniedz īpašā Margaritas glāzē un dekorē ar laima šķēlīti.</p>
+            <img src="https://www.liquor.com/thmb/JQgDGy26Zsw-_cFGKH4zNH9PlXk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Frozen-Margarita-1500x1500-hero-191e49b3ab4f4781b93f3cfacac25136.jpg" alt="Margarita">
+            <div class="poga">
+                <button onclick="alert('Margarita tiek apskatīta!')">Uzspied šeit, lai uzzinātu vairāk!</button>
+            </div>
+            
+            <div class="chart-description">
+                <h4>Datu Vizualizācija 1: Kokteiļu receptes komponenti</h4>
+                <p>Šajā grafikā redzami Margarita kokteiļa galvenie komponenti un to procentuālais sadalījums. Dati parāda proporcionāli, cik no katras sastāvdaļas nepieciešams idealā Margarita receptē.</p>
+                nvas id="margarittaChart"></canvas>
+            </div>
+        </section>
+
+        <!-- EXAMPLE 2: Mojito -->
+        <section class="cocktail-section">
+            <h3>Piemērs 2: Mojito</h3>
+            <p>Mojito ir kubiešu tradicionālais punšs. Tas ir gards un vasarīgs kokteilis, kas tiek pagatavots dažādās garšās, bet orģināli tam piemīt citrusaugļu un piparmētras garšas kombinācija.</p>
+            <img src="https://www.saveur.com/uploads/2007/02/SAVEUR_Mojito_1149-Edit-scaled.jpg?auto=webp" alt="Mojito">
+            <div class="poga">
+                <button onclick="alert('Mojito tiek apskatīta!')">Uzspied šeit, lai uzzinātu vairāk!</button>
+            </div>
+            
+            <div class="chart-description">
+                <h4>Datu Vizualizācija 2: Kokteiļu populārums Latvijā</h4>
+                <p>Šis stobru grafiks parāda trīs populāro vasaras kokteiļu pieņemtības līmeni Latvijas bāros un restorānos. Dati iegūti no CSP (Centrālā Statistikas Pārvalde) pētījuma par alkohola produktu patēriņu.</p>
+                nvas iid="cocktailPopularityChart"></canvas>
+            </div>
+        </section>
+
+        <!-- EXAMPLE 3: Piña Colada -->
+        <section class="cocktail-section">
+            <h4>Piemērs 3: Piña Colada</h4>
+            <p>Kokteiļa nosaukums tulkojot no spāņu valodas nozīmē "izspiests ananāss". Tas ir tropiskā kokteilis ar kokosriekstu un rumā.</p>
+            <img src="https://cookingwithcurls.com/wp-content/uploads/2015/05/Classic-Piña-Colada-A-sweet-tropical-cocktail-made-with-rum-pineapple-juice-and-coconut-cream-cookingwithcurls.com_.jpg" alt="Piña Colada">
+            <div class="poga">
+                <button onclick="alert('Piña Colada tiek apskatīta!')">Uzspied šeit, lai uzzinātu vairāk!</button>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Amazing Cocktails Team. All rights reserved.</p>
+    </footer>
+    
+    <!-- JavaScript File -->
+    <script src="main.js"></script>
+</body>
+</html>
